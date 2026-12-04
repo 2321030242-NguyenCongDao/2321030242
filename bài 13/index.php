@@ -1,3 +1,13 @@
+<?php
+    ob_start(); // để header() trong các file include vẫn chạy
+    session_start();
+    include('connect.php');
+
+    if (!isset($_SESSION['dangnhapthanhcong']) || $_SESSION['dangnhapthanhcong'] != "sucses") {
+        header('location: login.php');
+        exit;
+    }
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,13 +43,6 @@
     </style>
 </head>
 <body>
-    <?php
-        include('connect.php');
-        session_start();
-        if(!isset($_SESSION['dangnhapthanhcong']) && !$_SESSION['dangnhapthanhcong'] == "sucses"){
-            header('location: login.php');
-        }
-    ?>
     <nav>
         <ul>
             <li><a href="index.php?trang=taikhoan">Tài khoản</a></li>
@@ -69,6 +72,9 @@
                     break;
                 case "xoatk":
                     include("xoatk.php");
+                    break;
+                case "suatk":
+                    include("suatk.php");
                     break;
             } 
         }

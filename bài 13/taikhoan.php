@@ -42,7 +42,7 @@
             <td><?php echo $row['email'] ?></td>
             <td><?php echo $row['so_dien_thoai'] ?></td>
             <td>
-                <a href="#">Sửa</a>
+                <a class="sua" href="index.php?trang=suatk&id=<?php echo $row['id'] ?>">Sửa</a>
                 <a class="xoa" href="index.php?trang=xoatk&id=<?php echo $row['id'] ?>">Xóa</a>
             </td>
         </tr>

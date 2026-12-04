@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="danh-muc">
+        <ul class="danh-sach-danh-muc">
+            <img class="logo" src="../ảnh/noimage.jpg">
+            <li class="muc"><a class="lien-ket-muc" href="#">Trang Chủ</a></li>
+            <li class="muc"><a class="lien-ket-muc" href="#">Giới Thiệu</a></li>
+            <li class="muc"><a class="lien-ket-muc" href="#">Tuyển Sinh</a></li>
+            <li class="muc"><a class="lien-ket-muc" href="#">Đào Tạo</a></li>
+            <li class="muc"><a class="lien-ket-muc" href="#">Nghiên Cứu Và Liên Hệ</a></li>
+            <button>NÚT CTA</button>
+        </ul>
+    </nav>
+    <main>
+        <div class="khoi-phai">
+            <div class="tin">
+                <div class="tin-tren">
+                    <h3 class="tieu-de">Tiêu Đề</h3>
+                    <button>Tìm Hiểu</button>
+                </div>
+                <div class="danh-sach-tin">
+                    <div class="bai-viet">
+                        <div class="bai-viet-khoi-anh">
+                            <img src="../ảnh/1687666289.jpg" alt="">
+                        </div>
+                        <div class="bai-viet-thoi-gian">
+                            <div>
+                                <p>Giới Thiệu Trường Đại Học</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tin">
+                <div class="tin-tren">
+                    <h3 class="tieu-de">Nội Dung Nổi Bật</h3>
+                    
+                </div>
+                <div class="danh-sach-tin">
+                    <div class="bai-viet">
+                        <div class="bai-viet-khoi-anh">
+                            <img src="../ảnh/noimage.jpg" alt="">
+                        </div>
+                        <div class="bai-viet-thoi-gian">
+                            <p>05/05/2026</p>
+                        </div>
+                        <div>
+                            <p>Giới Thiệu Ngành Học</p>
+                        </div>
+                    </div>
+                    <div class="bai-viet">
+                        <div class="bai-viet-khoi-anh">
+                            <img src="../ảnh/noimage.jpg" alt="">
+                        </div>
+                        <div class="bai-viet-thoi-gian">
+                            <p>05/05/2026</p>
+                        </div>
+                        <div>
+                            <p>Tin Tức Nổi Bật</p>
+                        </div>
+                    </div>
+                    <div class="bai-viet">
+                        <div class="bai-viet-khoi-anh">
+                            <img src="../ảnh/noimage.jpg" alt="">
+                        </div>
+                        <div class="bai-viet-thoi-gian">
+                            <p>05/05/2026</p>
+                        </div>
+                        <div>
+                            <p>Thông Tin Tuyển Sinh</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div class="thongtin">
+                <div class="tin">
+                    <h3 class="tieu-de">Thông Tin Liên hệ</h3>
+                    Địa Chỉ: Hà Nội
+                    email: 123@gmail.com
+                    SĐT: 0123456789
+                </div>
+            </div>
+        </div>
+    </main>
+<style>
+.danh-sach-danh-muc {
+    list-style: none;
+    margin: 0;
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+}
+.lien-ket-muc {
+    text-decoration: none;
+    color: black;
+}
+.logo{
+    width: 100px;
+}
+body {
+    margin: 0;
+}
+
+.danh-muc {
+    background-color: #2fa4e7;
+}
+
+.danh-sach-danh-muc {
+    list-style: none;
+    margin: 0;
+    display: flex;
+    padding: 10px;
+    gap: 15px;
+}
+
+.lien-ket-muc {
+    text-decoration: none;
+    color: white;
+}
+
+main {
+    display: flex;
+}
+
+.khoi-trai {
+    width: 20%;
+    height: 90vh;
+    border-right: 1px solid #2fa4e7;
+}
+
+p {
+    margin: 0px;
+}
+
+input {
+    width: 100%;
+    padding: 10px 0;
+    border-radius: 5px;
+    border: 2px solid #dedede;
+}
+
+.khoi-dang-nhap {
+    width: 90%;
+    height: 300px;
+    margin: 10px auto;
+}
+
+.thong-tin {
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 0;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #dedede;
+    color: black;
+}
+
+.khoi-phai {
+    width: 80%;
+    height: 90vh;
+}
+
+.tin {
+    width: 95%;
+    height: 300px;
+    margin: 20px auto;
+    border: 1px solid #2fa4e7;
+    border-radius: 10px;
+}
+
+.tin-tren {
+    width: 95%;
+    margin: auto;
+    border-bottom: 1px solid #2fa4e7;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+h3 {
+    margin: 0;
+}
+
+.danh-sach-tin {
+    width: 95%;
+    margin: auto;
+    padding: 10px;
+    display: flex;
+}
+
+.bai-viet {
+    width: 25%;
+    margin-right: 20px;
+}
+
+.bai-viet-khoi-anh {
+    width: 100%;
+}
+
+.bai-viet-thoi-gian {
+    display: flex;
+    justify-content: flex-end;
+}
+
+img {
+    width: 100%;
+    height: 20vh;
+    border-radius: 10px;
+}
+
+.danh-muc-trai{
+    width: 90%;
+    margin: 10px 0;
+}
+.muc-trai{
+    text-decoration: none;
+    color:#2fa4e7;
+    border-bottom: 1px solid #2fa4e7;
+    padding: 10px 15px;
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+}
+.muc-trai-trang-chu{
+    color:#2fa4e7;
+    text-decoration: none;
+    border-bottom: 1px solid #2fa4e7;
+    padding: 10px 15px;
+    display: block;
+}
+.bai-viet{
+    justify-content: right;
+}
+</style>
+</body>
+</html>

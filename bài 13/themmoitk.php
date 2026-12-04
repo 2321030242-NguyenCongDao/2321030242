@@ -1,4 +1,9 @@
 <?php
+    $id = $_GET['id'];
+    $sqltaikhoan = "select * from nguoi_dung where id = $id";
+    echo $sqlTaiKhoan;
+    $ketQua = mysqli_query($conn, $sqlTaiKhoan);
+    $taiKhoan = mysqli_fetch_assoc($ketQua);
     if(isset($_POST['tendangnhap']) && 
         isset($_POST['matkhau']) &&
         isset($_POST['email']) &&
