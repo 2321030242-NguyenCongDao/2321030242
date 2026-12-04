@@ -76,6 +76,15 @@
                 case "suatk":
                     include("suatk.php");
                     break;
+                case "themmoitl":
+                    include("themmoitl.php");
+                    break;
+                case "capnhattheloai":
+                    include("capnhattl.php");
+                    break;
+                case "xoatl":
+                    include("xoatl.php");
+                    break;
             } 
         }
     ?>

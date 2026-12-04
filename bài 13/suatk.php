@@ -11,7 +11,7 @@
             if ($mk != '') {
                 $stmt = mysqli_prepare($conn, "UPDATE nguoi_dung SET ten_dang_nhap=?, email=?, so_dien_thoai=?, mat_khau=? WHERE id=?");
                 mysqli_stmt_bind_param($stmt, "ssssi", $ten, $email, $sdt, $mk, $id);
-            } else { // để trống mật khẩu thì giữ mật khẩu cũ
+            } else {
                 $stmt = mysqli_prepare($conn, "UPDATE nguoi_dung SET ten_dang_nhap=?, email=?, so_dien_thoai=? WHERE id=?");
                 mysqli_stmt_bind_param($stmt, "sssi", $ten, $email, $sdt, $id);
             }
@@ -40,7 +40,7 @@
 <form action="index.php?trang=suatk&id=<?php echo $id ?>" method="POST">
     <p>Tên đăng nhập</p>
     <input name="tendangnhap" type="text" value="<?php echo htmlspecialchars($taiKhoan['ten_dang_nhap']) ?>">
-    <p>Mật khẩu mới (để trống nếu không đổi)</p>
+    <p>Mật khẩu mới</p>
     <input name="matkhau" type="password">
     <p>Email</p>
     <input name="email" type="email" value="<?php echo htmlspecialchars($taiKhoan['email']) ?>">

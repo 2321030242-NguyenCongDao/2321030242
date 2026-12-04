@@ -1,21 +1,16 @@
 <?php
-    $id = $_GET['id'];
-    $sqltaikhoan = "select * from nguoi_dung where id = $id";
-    echo $sqlTaiKhoan;
-    $ketQua = mysqli_query($conn, $sqlTaiKhoan);
-    $taiKhoan = mysqli_fetch_assoc($ketQua);
     if(isset($_POST['tendangnhap']) && 
         isset($_POST['matkhau']) &&
         isset($_POST['email']) &&
-        isset($_POST['soDienThoai'])){
-            $tenDangNhap = $_POST['tenDangNhap'];
-            $matKhau = $_POST['matKhau'];
+        isset($_POST['sodienthoai'])){
+            $tendangnhap = $_POST['tendangnhap'];
+            $matkhau = $_POST['matkhau'];
             $email = $_POST['email'];
-            $soDienThoai = $_POST['soDienThoai'];
-            if(!empty($tenDangNhap) &&
-            !empty($matKhau) &&
+            $sodienthoai = $_POST['sodienthoai'];
+            if(!empty($tendangnhap) &&
+            !empty($matkhau) &&
             !empty($email) &&
-            !empty($soDienThoai)){
+            !empty($sodienthoai)){
                 $sql = "INSERT INTO `nguoi_dung`(`ten_dang_nhap`, `mat_khau`, `email`, `so_dien_thoai`) VALUES ('$tenDangNhap','$matKhau','$email','$soDienThoai')";
 
                 if(mysqli_query($conn, $sql)){
