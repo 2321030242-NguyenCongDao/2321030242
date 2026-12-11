@@ -85,6 +85,15 @@
                 case "xoatl":
                     include("xoatl.php");
                     break;
+                case "themmoiphim":
+                    include("themmoiphim.php");
+                    break;
+                case "xoaphim":
+                    include("xoaphim.php");
+                    break;
+                case "capnhatphim":
+                    include("capnhatphim.php");
+                    break;
             } 
         }
     ?>
